@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#333333"
+    tools:context=".JalakBali">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/imageView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:adjustViewBounds="true"
+                app:srcCompat="@drawable/jalakbali" />
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Jalak Bali"
+                android:textColor="@color/white"
+                android:fontFamily="@font/poppins_semibold"
+                android:textSize="20sp"
+                android:layout_marginTop="10dp"
+                android:layout_marginHorizontal="10dp" />
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/textView2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="10dp"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="@font/poppins_regular"
+                    android:text="Jalak Bali (Leucopsar rothschildi) adalah burung endemik Indonesia yang hanya ditemukan di hutan dan padang rumput terbuka di Bali bagian barat. Burung ini memiliki bulu putih bersih dengan ujung sayap dan ekor hitam, serta lingkar mata berwarna biru cerah yang khas. Jalak Bali termasuk satwa yang sangat langka dan terancam punah akibat perburuan liar dan hilangnya habitat, sehingga dilindungi secara ketat oleh pemerintah. Burung ini juga menjadi simbol fauna khas Bali dan upaya konservasinya terus dilakukan melalui penangkaran dan pelepasliaran kembali ke alam.\n\n 1. Makanan\nJalak Bali termasuk burung omnivora. Makanan utamanya adalah buah-buahan, biji-bijian, serangga kecil (seperti jangkrik, ulat, dan semut), serta cacing tanah. Di penangkaran, sering diberi pakan tambahan seperti pepaya, pisang, jangkrik, dan voer burung.\n\n2. Habitat\nHabitat alami Jalak Bali terdapat di hutan monsun tropis, savana, serta padang rumput terbuka di bagian barat Pulau Bali, khususnya di kawasan Taman Nasional Bali Barat. Mereka biasanya bersarang di lubang pohon, terutama pohon dengan batang besar.\n\n3. Ciri-ciri\nFisik Ukuran tubuh sekitar 25 cm.Bulu dominan putih, dengan ujung sayap dan ekor hitam.Memiliki lingkar mata berwarna biru cerah.Paruh runcing berwarna abu-abu kekuningan.\n\n4. Jenis\nSecara umum, Jalak Bali hanya dikenal satu spesies, yaitu Leucopsar rothschildi. Namun, karena penangkaran, ada beberapa variasi warna paruh dan jambul, tetapi tetap satu spesies asli.\n\n 5. Perilaku\nHidup berkelompok kecil (3–12 ekor).Aktif di siang hari (diurnal).Bersifat sangat waspada, jika merasa terganggu akan terbang dan mengeluarkan suara keras.\n\n6. Status\nKonservasi Jalak Bali berstatus Kritis (Critically Endangered) menurut IUCN Red List. Populasi liarnya sempat turun drastis hingga hanya tersisa puluhan ekor akibat perburuan liar dan hilangnya habitat.\n\n7. Upaya Pelestarian \nPenangkaran di berbagai taman burung dan lembaga konservasi.Pelepasliaran di Taman Nasional Bali Barat.Perlindungan hukum dari pemerintah Indonesia (UU No. 5 Tahun 1990 dan PP No. 7 Tahun 1999)."
+                    android:textColor="@color/white"
+                    android:textSize="15sp" />
+
+            </ScrollView>
+
+            <Button
+                android:id="@+id/button"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginHorizontal="10dp"
+                android:layout_marginBottom="30dp"
+                android:text="Satwa Selanjutnya"
+                android:layout_gravity="right"
+                app:cornerRadius="0dp"
+                android:backgroundTint="#EE8526"
+                android:textSize="15sp"
+                android:fontFamily="@font/poppins_bold" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

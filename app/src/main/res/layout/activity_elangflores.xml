@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#333333"
+    tools:context=".ElangFlores">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/imageView7"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:adjustViewBounds="true"
+                app:srcCompat="@drawable/elangflores"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:fontFamily="@font/poppins_semibold"
+                android:layout_marginTop="10dp"
+                android:layout_marginHorizontal="10dp"
+                android:text="Elang Flores" />
+
+            <ScrollView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="10dp"
+                    android:textColor="@color/white"
+                    android:fontFamily="@font/poppins_regular"
+                    android:textSize="15sp"
+                    android:text="Di tengah hutan lebat Pulau Flores, ada satu burung pemangsa yang begitu istimewa: Elang Flores (Nisaetus floris). Ia hanya hidup di pulau ini dan beberapa pulau kecil sekitarnya, menjadikannya salah satu burung paling langka di Indonesia. Dengan tubuh besar dan sayap lebar, elang ini mudah dikenali dari jambul khas di kepalanya serta tatapan matanya yang tajam, seakan selalu waspada mengawasi sekitarnya.\n\nElang Flores biasanya bertengger di pohon-pohon tinggi, menanti waktu yang tepat untuk menyergap mangsa. Burung kecil, mamalia mungil, bahkan reptil bisa menjadi santapannya. Sebagai predator puncak, ia punya peran penting menjaga keseimbangan alam di hutan Flores.\n\n Sayangnya, keberadaan elang megah ini kini berada di ujung tanduk. Populasinya diperkirakan hanya tinggal ratusan ekor. Hutan yang semakin menyempit akibat perambahan dan perburuan membuat ruang hidup mereka semakin terbatas. Karena itu, Elang Flores masuk dalam daftar Critically Endangered menurut IUCN, artinya sangat kritis dan terancam punah.\n\n Namun, masih ada harapan. Pemerintah bersama masyarakat dan lembaga konservasi terus berusaha melindunginya—mulai dari menjaga kawasan hutan, melarang perburuan, hingga meningkatkan kesadaran bahwa Elang Flores adalah bagian berharga dari identitas alam Flores. Ia bukan sekadar burung pemangsa, melainkan simbol keindahan dan kekayaan hayati Nusantara.\n\n Ada juga beberapa ciri cirinya :\n\n1. Ciri Ciri Fisik\n>Ukuran tubuh relatif besar, panjang sekitar 70–80 cm dengan rentang sayap lebar.\n>Bulu tubuh dominan cokelat gelap dengan bagian dada lebih terang.\n>Memiliki jambul di kepala, mirip dengan elang brontok.\n>Tatapan mata tajam dengan iris berwarna kuning hingga cokelat.\n\n2. Habitat\n>Hidup di hutan primer dan sekunder di wilayah pegunungan Flores.\n>Lebih sering terlihat bertengger di pohon tinggi untuk mengamati mangsa.\n>Membutuhkan kawasan hutan luas yang masih alami untuk berkembang biak." />
+
+            </ScrollView>
+
+
+            <Button
+                android:id="@+id/button"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginHorizontal="10dp"
+                android:layout_marginBottom="30dp"
+                android:text="Satwa Selanjutnya"
+                android:layout_gravity="right"
+                app:cornerRadius="0dp"
+                android:backgroundTint="#EE8526"
+                android:textSize="15sp"
+                android:fontFamily="@font/poppins_bold" />
+
+        </LinearLayout>
+
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

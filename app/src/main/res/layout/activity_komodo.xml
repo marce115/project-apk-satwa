@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#333333"
+    tools:context=".Komodo">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:srcCompat="@drawable/komodosmt_3"
+                android:adjustViewBounds="true"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Komodo"
+                android:textSize="20sp"
+                android:fontFamily="@font/poppins_semibold"
+                android:layout_marginTop="20dp"
+                android:layout_marginLeft="10dp"
+                android:textColor="@color/white"/>
+
+            <ScrollView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="527dp"
+                    android:layout_marginHorizontal="10dp"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="@font/poppins_regular"
+                    android:text="Komodo (Varanus komodoensis) adalah spesies kadal terbesar di dunia dan satu-satunya hewan purba yang masih hidup hingga kini. Komodo hanya ditemukan di Indonesia, tepatnya di Pulau Komodo, Rinca, Gili Motang, Gili Dasami, dan sebagian Flores. Hewan ini dikenal sebagai predator puncak karena tidak ada pemangsa lain yang mengancamnya di habitat aslinya.\n\nKarakteristik :
+                    \n-  Kadal terbesar di dunia: Panjang bisa mencapai 3 meter dan berat lebih dari 70 kg.
+                    \n-  Tubuh kuat dan bersisik: Kulit keras, ekor panjang, dan cakar tajam.
+                    \n-  Gigitan beracun: Air liurnya mengandung bakteri dan racun yang melemahkan mangsa.
+                    \n-  Indra penciuman tajam: Bisa mendeteksi bau dari jarak hingga 9 km.
+                    \n-  Habitat terbatas: Hanya ditemukan di beberapa pulau di Indonesia seperti Komodo, Rinca, dan Flores.
+                    \n-  Terancam punah: Dilindungi karena populasinya yang terbatas dan rentan terhadap perubahan lingkungan.
+                    "
+                    android:textColor="@color/white"
+                    android:textSize="15sp" />
+
+            </ScrollView>
+
+            <Button
+                android:id="@+id/button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right"
+                android:layout_marginHorizontal="10dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="30dp"
+                android:backgroundTint="#EE8526"
+                android:fontFamily="@font/poppins_bold"
+                android:textSize="15sp"
+                android:text="Satwa Selanjutnya"
+                app:cornerRadius="0dp" />
+
+
+        </LinearLayout>
+
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
